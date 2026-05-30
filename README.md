@@ -15,9 +15,23 @@ Ao longo da carreira, liderei iniciativas estratégicas em momentos críticos, i
 Possuo forte atuação em ITSM/ITIL, com ênfase em Gestão de Problemas, Root Cause Analysis (RCA) e condução de post-mortems estruturados. Atuo na definição de planos de ação que elevam a resiliência do ambiente tecnológico, mitigam riscos operacionais e aumentam a qualidade dos serviços de TI.
  
 Como parte da minha evolução profissional, venho aprofundando conhecimentos em Ciência de Dados, Machine Learning e Redes Neurais, com o objetivo de aplicar técnicas analíticas avançadas na identificação de padrões, recorrências e otimização da operação de TI.
- 
+
+--- 
+
+## ITSM
+Aplicações voltadas para Gestão de Serviços de TI.
+
+### Gestão Post-Mortem
+- Incident Review
+- RCA
+- ServiceNow
+- Automação de relatórios
+- Detecção de recorrências com NLP
+  
+---
+
 ## IoT
-Minha paixão como hobbie e dedicação nos tempos livres aos finais de semana, dedicando ao aprendizado de Projetos de Internet das Coisas utilizando ESP32, Arduino e Raspberry Pi.
+Minha paixão como hobbie e dedicação nos tempos livres aos finais de semana. Aprendizado de Eletrônica, Projetos de Internet das Coisas utilizando ESP32, Arduino e Raspberry Pi.
 
 ### Telemetria
 - GPS com gravação Offline
@@ -34,18 +48,6 @@ Minha paixão como hobbie e dedicação nos tempos livres aos finais de semana, 
 - Sensores
 - Motores
 - Reconhecimento Facial com ESP32
-
----
-
-## ITSM
-Aplicações voltadas para Gestão de Serviços de TI.
-
-### Gestão Post-Mortem
-- Incident Review
-- RCA
-- ServiceNow
-- Automação de relatórios
-- Detecção de recorrências com NLP
 
 ---
 
